@@ -40,6 +40,8 @@ img { max-width: 100%; }
 /* Hero (home) */
 .hero { background: var(--blue); color: var(--blue-ink); }
 .hero-inner { padding-block: 40px 52px; display: flex; flex-direction: column; gap: 20px; }
+.hero-since { font-family: var(--mono); font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--yellow); display: inline-flex; align-items: center; gap: 10px; margin: 0; }
+.hero-since .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--orange); flex: none; }
 .hero h1 { font-size: clamp(42px, 7vw, 80px); font-weight: 800; max-width: 14ch; }
 .hero h1 em { font-style: normal; color: var(--yellow); }
 .lede { font-size: 19px; color: var(--blue-soft); max-width: 40em; }

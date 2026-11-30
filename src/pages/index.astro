@@ -4,7 +4,7 @@ import RecordCard from '../components/RecordCard.astro';
 import StartNote from '../components/StartNote.astro';
 import ComingUp from '../components/ComingUp.astro';
 import { SITE, TYPES, TYPE_KEYS, PILOT_TYPES } from '../site.config';
-import { loadAll, counted, quarterOf } from '../lib/records';
+import { loadAll, counted, quarterOf, fmtDate } from '../lib/records';
 
 const { recs, orgs } = await loadAll();
 const live = counted(recs);
@@ -36,6 +36,7 @@ const jsonld = {
 <Base jsonld={jsonld}>
   <section class="hero">
     <div class="wrap hero-inner">
+      <p class="hero-since"><span class="dot" aria-hidden="true"></span>The record began <time datetime={SITE.recordStart}>{fmtDate(new Date(SITE.recordStart))}</time></p>
       <h1>Detroit's innovation, <em>on the record.</em></h1>
       <p class="lede">Dated, sourced milestones from Detroit founders and businesses: who launched, who got selected, who got funded, and by whom.</p>
       <form class="search" action="/records/" method="get" role="search">
