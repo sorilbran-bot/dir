@@ -465,5 +465,14 @@
       "stamped": "2026-11-25T16:14:26Z",
       "status": "anchored"
     }
+  ],
+  "DIR-2026-0023": [
+    {
+      "file": "/proofs/DIR-2026-0023/adf14199cc8e.md",
+      "proof": "/proofs/DIR-2026-0023/adf14199cc8e.md.ots",
+      "sha256": "adf14199cc8e603d8946f28465b79f6fd43540e9b33f622d8204bf61be5e2d8c",
+      "stamped": "2026-11-30T22:02:53Z",
+      "status": "pending"
+    }
   ]
 }
