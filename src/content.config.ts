@@ -20,13 +20,14 @@ const records = defineCollection({
   schema: z.object({
     record_id: z.string().regex(/^DIR-\d{4}-\d{4}$/, 'Use the format DIR-2026-0001'),
     title: z.string(), // one factual sentence, announcement style
-    type: z.enum(['launch', 'cohort', 'funding', 'selected-participation', 'award', 'partnership', 'growth']),
+    type: z.enum(['launch', 'cohort', 'funding', 'selected-participation', 'award', 'partnership', 'growth', 'workshop']),
     date: z.coerce.date(), // the date it happened
     published: z.coerce.date(),
     businesses: z.array(reference('businesses')).min(1),
     counterparty: reference('organizations').optional(), // launches may have none
     program: z.string().optional(), // cohort, competition or event name
     round: z.string().optional(), // slug of a round listed on the counterparty's program page, e.g. round-3
+    led_by: z.array(z.object({ name: z.string(), role: z.string().optional() })).default([]), // workshops and talks: who taught or led it, e.g. { name: Jane Doe, role: Co-led }
     status: z.enum(['both-sides', 'one-side', 'launch-verified']),
     amount: z.string().default('undisclosed'), // funding only, e.g. "$250,000"
     funding_kind: z.enum(['grant', 'investment', 'loan', 'prize']).optional(),

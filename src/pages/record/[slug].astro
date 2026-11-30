@@ -41,6 +41,7 @@ const ROLE: Record<string, string> = {
   award: 'Awarding body',
   partnership: 'Partner organization',
   growth: 'Client or partner',
+  workshop: 'Host',
   launch: 'Organization',
 };
 const role = ROLE[r.type] ?? 'Organization';
@@ -74,6 +75,7 @@ const jsonld = {
   locationCreated: { '@type': 'Place', name: 'Detroit, Michigan' },
   about: r.businesses.map(bizNode),
   ...(r.counterparty ? { mentions: { '@type': 'Organization', name: r.counterparty.data.name, url: r.counterparty.data.website } } : {}),
+  ...(d.led_by.length ? { contributor: d.led_by.map((p) => ({ '@type': 'Person', name: p.name })) } : {}),
   citation: d.sources.map((s) => s.url),
   isPartOf: { '@type': 'Dataset', name: SITE.name, url: SITE.url },
   publisher: { '@type': 'Organization', name: SITE.publisher, url: SITE.publisherUrl },
@@ -119,6 +121,7 @@ const jsonld = {
         {founders.length > 0 && <div><dt>{founders.length > 1 ? 'Founders' : 'Founder'}</dt><dd>{founders.map((f, i) => <>{i > 0 && (i === founders.length - 1 ? ' and ' : ', ')}{f.profile_consent && f.profile_url ? <a href={f.profile_url}>{f.name}</a> : f.name}</>)}</dd></div>}
         {r.counterparty && <div><dt>{role}</dt><dd><a href={`/org/${r.counterparty.id}/`}>{r.counterparty.data.name}</a></dd></div>}
         {d.program && <div><dt>Program or event</dt><dd>{d.program}</dd></div>}
+        {d.led_by.length > 0 && <div><dt>Led by</dt><dd>{d.led_by.map((p, i) => <>{i > 0 && (i === d.led_by.length - 1 ? ' and ' : ', ')}{p.name}{p.role && ` (${p.role.toLowerCase()})`}</>)}</dd></div>}
         {r.type === 'funding' && <div><dt>Amount</dt><dd>{d.amount === 'undisclosed' ? 'Not made public' : d.amount}{d.funding_kind && ` (${d.funding_kind})`}</dd></div>}
         <div><dt>Record ID</dt><dd class="mono">{d.record_id}</dd></div>
         <div><dt>Published</dt><dd>{fmtDate(d.published)}</dd></div>

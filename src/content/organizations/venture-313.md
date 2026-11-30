@@ -18,6 +18,16 @@ connections:
     role: partner
     note: "Loans of up to $250,000. It also organizes pitch events for tech founders, including Tech the Halls, and fields applicant questions for Pitch 26"
 rounds:
+  - slug: protect-your-genius-2026
+    label: Protect Your Genius 2026
+    event: 2026-11-19
+    event_label: Workshop
+    venue: The Highland Room, 13232 Woodward Ave., Highland Park
+    speakers:
+      - Princess Castleberry, workshop leader (Castleberry Global)
+      - Shalece L. Daniels, Edge to Ease experience
+    announcement_url: https://www.linkedin.com/posts/building-a-business-takes-everything-youve-share-7525985810626531328-yWbd/
+    note: "A founder burnout lunch workshop for Detroit founders, capped at 75 guests. Venture 313 brought it back after a first session the year before, with Detroit Development Fund. Lunch was provided."
   - slug: pitch-26
     label: Pitch 26
     format: pitch-competition

@@ -24,6 +24,7 @@ export const TYPES = {
   award: { label: 'Award or recognition', plural: 'Awards and recognition', blurb: 'A named honor from a named body' },
   partnership: { label: 'Partnership', plural: 'Partnerships', blurb: 'A formal agreement with a named organization' },
   growth: { label: 'Growth', plural: 'Growth', blurb: 'A contract or expansion with a named counterparty' },
+  workshop: { label: 'Workshop', plural: 'Workshops', blurb: 'Workshops, classes and trainings hosted for Detroit founders' },
 } as const;
 
 export type RecordType = keyof typeof TYPES;

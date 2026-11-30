@@ -30,6 +30,7 @@ content:
             - { value: award, label: Award or recognition }
             - { value: partnership, label: Partnership }
             - { value: growth, label: Growth }
+            - { value: workshop, label: Workshop }
       - { name: date, label: "Date it happened", type: date, required: true }
       - { name: published, label: "Date published on DIR", type: date, required: true }
       - name: businesses
@@ -43,6 +44,13 @@ content:
         type: reference
         options: { collection: organizations, search: name, value: "{fields.slug}", label: "{fields.name}" }
       - { name: program, label: "Program, competition or event name", type: string }
+      - name: led_by
+        label: "Led by (workshops and talks)"
+        type: object
+        list: true
+        fields:
+          - { name: name, label: Name, type: string }
+          - { name: role, label: "Role (leave empty for the lead; e.g. Co-led)", type: string }
       - name: status
         label: Documentation status
         type: select
