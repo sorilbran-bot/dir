@@ -495,6 +495,13 @@
       "sha256": "91428b63b91ccbb282f47d3e988b08bbddfa63171d3c8a73856b4a8143281afa",
       "stamped": "2026-12-01T01:23:47Z",
       "status": "pending"
+    },
+    {
+      "file": "/proofs/DIR-2026-0025/f22d836db595.md",
+      "proof": "/proofs/DIR-2026-0025/f22d836db595.md.ots",
+      "sha256": "f22d836db595777afd309b99f81516f312b3d0ab43ac790e238f5e84daeb6491",
+      "stamped": "2026-12-01T01:58:37Z",
+      "status": "pending"
     }
   ]
 }
