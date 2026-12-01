@@ -12,6 +12,19 @@ connections:
     role: partner
     note: "BTS is headquartered at Michigan Central and holds programming at Newlab"
 rounds:
+  - slug: the-current-2026
+    label: "The Current: BTS Creative Challenge 2026"
+    format: challenge
+    event: 2026-11-24
+    event_label: Winners announced
+    announced: 2026-11-24
+    announcement_url: https://www.linkedin.com/posts/blacktechsaturdays-thecurrentdetroit-creativeenergyweek-ugcPost-7531024748231733248-ubey/
+    awards: "$10,000 in prizes: $5,000 first place, $3,500 second, $1,500 third"
+    note: "Built with the RECESS conference. During Creative Energy Week, Detroit's problem solvers and storytellers were asked to find a Current (a person, idea, problem or business worth more light) and make something that does something. Entries came in as film, sound, code, couture and apps. BTS says there will be another creative challenge."
+    participants:
+      - Thomas Ingram, first place (ArtSkool Creative Network)
+      - Victoria Bayagich, second place (Watercolor Connections, Brushline)
+      - Red Jennings, third place ("Let's Duey")
   - slug: brotherhood-that-scales-2026
     label: Brotherhood That Scales 2026
     event: 2026-12-19
