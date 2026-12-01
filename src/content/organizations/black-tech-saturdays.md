@@ -12,6 +12,26 @@ connections:
     role: partner
     note: "BTS is headquartered at Michigan Central and holds programming at Newlab"
 rounds:
+  - slug: brotherhood-that-scales-2026
+    label: Brotherhood That Scales 2026
+    event: 2026-12-19
+    event_label: Brunch, 10 AM to 2 PM, Detroit
+    announced: 2026-11-16
+    announcement_url: https://www.linkedin.com/posts/blacktechsaturdays-bridgingtechspaces-brotherhoodthatscales-ugcPost-7528111940422909953-Nxow/
+    awards: "Year three of a curated brunch with curated conversations, described by BTS as for Black men and men of color. RSVP: https://luma.com/nsxm9yjg"
+    note: "First held in 2024. A nine-man planning committee added three breakouts for 2026. Co-hosted by Chef E (Ederique Goudia), who prepared the brunch, and Marvin L. Logan Jr."
+    speakers:
+      - Ederique Goudia (Chef E), co-host, founder of In the Business of Food
+      - Marvin L. Logan Jr., co-host, Director of Economic Prosperity at the Rocket Community Fund
+      - Andre Ebron, breakout lead (mental health, personal growth and spiritual growth), founder and CEO of Ebron & Associates
+      - Marc Alexander, breakout lead (mental health, personal growth and spiritual growth), co-founder and CEO of Lite Raise
+      - Kristen S. Candler, breakout lead (mental health, personal growth and spiritual growth), founding CEO of Minchyn
+      - Brandon Cooper, breakout lead (AI and digital tools), co-founder and CEO of Aphid
+      - Shawn Thornton, breakout lead (AI and digital tools), founder and CEO of Smart Biz iT
+      - De'Lon Dixon, breakout lead (AI and digital tools), founder of Think Technologies
+      - Ryan Sanders, breakout lead (rest, comfort and room to dream), Senior Product Manager at Revela
+      - Ted Gloster Jr., breakout lead (rest, comfort and room to dream), founder and executive director of The Forigin Initiative
+      - Jay Rayford, breakout lead (rest, comfort and room to dream), behind Social Sushi and co-founder of SushiRitas
   - slug: leadership-cohort-2026
     label: Leadership Cohort 2026
     format: program-cohort
