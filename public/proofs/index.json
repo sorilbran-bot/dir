@@ -534,5 +534,14 @@
       "stamped": "2026-12-01T05:37:40Z",
       "status": "pending"
     }
+  ],
+  "DIR-2026-0029": [
+    {
+      "file": "/proofs/DIR-2026-0029/0e966e6807dc.md",
+      "proof": "/proofs/DIR-2026-0029/0e966e6807dc.md.ots",
+      "sha256": "0e966e6807dce390ff83130e9c408f8f11f5d0701f6033328da7436877f6e78c",
+      "stamped": "2026-12-01T05:56:31Z",
+      "status": "pending"
+    }
   ]
 }
