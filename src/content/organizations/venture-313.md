@@ -37,12 +37,12 @@ rounds:
     event_label: Finals
     venue: Bonstelle Theatre
     awards: $100,000 in non-dilutive cash prizes, shared among finalists, plus a place in the Venture 313 cohort
-    note: "Phase I applications closed October 21. Invited founders submitted Phase II applications November 2 to 10, and Phase II selection runs November 11 to 28. Applicant questions go to Detroit Development Fund."
+    note: "Phase I applications closed October 21. Invited founders submitted Phase II applications November 2 to 10, and Phase II selection ran November 11 to 28. More than 130 Detroit founders applied; an independent review team chose 25 semi-finalists, and judges chose five finalists, announced November 30. Applicant questions go to Detroit Development Fund."
     criteria:
       source_label: Venture 313 Pitch 26 page
       source_url: https://www.venture313.com/pitch26
       captured: 2026-11-24
-      last_checked: 2026-11-24
+      last_checked: 2026-12-03
       location_rule: The business must be operating in the City of Detroit.
       other:
         - Tech-enabled business.
