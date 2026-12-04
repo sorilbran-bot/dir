@@ -574,47 +574,57 @@
   ],
   "DIR-2026-0031": [
     {
+      "anchored_checked": "2026-12-04T20:57:58Z",
+      "bitcoin_block": 978746,
       "file": "/proofs/DIR-2026-0031/5009ca81b9ee.md",
       "proof": "/proofs/DIR-2026-0031/5009ca81b9ee.md.ots",
       "sha256": "5009ca81b9ee828a2bb50602d81a47a3d72af8237f3efad332440fbcb260b7b6",
       "stamped": "2026-12-04T07:27:42Z",
-      "status": "pending"
+      "status": "anchored"
     }
   ],
   "DIR-2026-0032": [
     {
+      "anchored_checked": "2026-12-04T20:58:00Z",
+      "bitcoin_block": 978729,
       "file": "/proofs/DIR-2026-0032/6283066794b2.md",
       "proof": "/proofs/DIR-2026-0032/6283066794b2.md.ots",
       "sha256": "6283066794b20b44f83313a3ba253b1dc867cd1e1175a8fae63fdc469c1e5a69",
       "stamped": "2026-12-04T07:27:44Z",
-      "status": "pending"
+      "status": "anchored"
     }
   ],
   "DIR-2026-0033": [
     {
+      "anchored_checked": "2026-12-04T20:58:02Z",
+      "bitcoin_block": 978770,
       "file": "/proofs/DIR-2026-0033/350c66e676fb.md",
       "proof": "/proofs/DIR-2026-0033/350c66e676fb.md.ots",
       "sha256": "350c66e676fb5a68710c131ef48937d8bbf1bbbf8da154958dd3d3df696738d8",
       "stamped": "2026-12-04T07:27:45Z",
-      "status": "pending"
+      "status": "anchored"
     }
   ],
   "DIR-2026-0034": [
     {
+      "anchored_checked": "2026-12-04T20:58:05Z",
+      "bitcoin_block": 978729,
       "file": "/proofs/DIR-2026-0034/65907f3c27b4.md",
       "proof": "/proofs/DIR-2026-0034/65907f3c27b4.md.ots",
       "sha256": "65907f3c27b416ca5740a932ec4797d24ef0620ee1a2a5a9adf9cc4956ab8406",
       "stamped": "2026-12-04T07:27:47Z",
-      "status": "pending"
+      "status": "anchored"
     }
   ],
   "DIR-2026-0035": [
     {
+      "anchored_checked": "2026-12-04T20:58:08Z",
+      "bitcoin_block": 978770,
       "file": "/proofs/DIR-2026-0035/a000ffc14375.md",
       "proof": "/proofs/DIR-2026-0035/a000ffc14375.md.ots",
       "sha256": "a000ffc14375ffe2a9dfdd5bb54917af723b35bc5db07e0d84f844c3d93f68a0",
       "stamped": "2026-12-04T07:27:48Z",
-      "status": "pending"
+      "status": "anchored"
     }
   ]
 }
