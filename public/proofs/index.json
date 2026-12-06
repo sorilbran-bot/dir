@@ -570,6 +570,13 @@
       "sha256": "5600b3e4644e9a6ba9f478275a8f72deb68cda8ce2c9c9d6551e1fdb115fe80e",
       "stamped": "2026-12-01T13:59:30Z",
       "status": "anchored"
+    },
+    {
+      "file": "/proofs/DIR-2026-0030/703092822ff1.md",
+      "proof": "/proofs/DIR-2026-0030/703092822ff1.md.ots",
+      "sha256": "703092822ff11f38a8d27f424220a4be90bfd5fd6a1573bedf6593ae2f63d9ce",
+      "stamped": "2026-12-06T07:55:16Z",
+      "status": "pending"
     }
   ],
   "DIR-2026-0031": [
