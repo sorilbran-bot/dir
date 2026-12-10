@@ -610,6 +610,13 @@
       "sha256": "fa0803b4d9fcbea744e8f51f1ee7e0cb84bf0c618b673d45655649cb2d13140b",
       "stamped": "2026-12-06T07:09:03Z",
       "status": "anchored"
+    },
+    {
+      "file": "/proofs/DIR-2026-0032/e280d8c500e3.md",
+      "proof": "/proofs/DIR-2026-0032/e280d8c500e3.md.ots",
+      "sha256": "e280d8c500e3dee22c16e4ce76a8630169175aa27f4f3e3c58251e4366d93139",
+      "stamped": "2026-12-10T14:11:00Z",
+      "status": "pending"
     }
   ],
   "DIR-2026-0033": [
@@ -652,6 +659,13 @@
       "sha256": "c1aa000c0209109f8c735fc7a2952df036c803cf4c4467e93bbc5770e4e3e166",
       "stamped": "2026-12-06T07:09:04Z",
       "status": "anchored"
+    },
+    {
+      "file": "/proofs/DIR-2026-0035/7c93e89e95c0.md",
+      "proof": "/proofs/DIR-2026-0035/7c93e89e95c0.md.ots",
+      "sha256": "7c93e89e95c0a4e785c51d0242390f78c5773b0af76813b2d60e2c2c5813abc7",
+      "stamped": "2026-12-10T14:11:01Z",
+      "status": "pending"
     }
   ]
 }
