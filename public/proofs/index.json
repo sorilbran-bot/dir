@@ -628,6 +628,13 @@
       "sha256": "350c66e676fb5a68710c131ef48937d8bbf1bbbf8da154958dd3d3df696738d8",
       "stamped": "2026-12-04T07:27:45Z",
       "status": "anchored"
+    },
+    {
+      "file": "/proofs/DIR-2026-0033/fce7ac425ec5.md",
+      "proof": "/proofs/DIR-2026-0033/fce7ac425ec5.md.ots",
+      "sha256": "fce7ac425ec551df7a5099dccc4f00fbccaa4f4945415413f79f103599346b33",
+      "stamped": "2026-12-10T14:12:42Z",
+      "status": "pending"
     }
   ],
   "DIR-2026-0034": [
