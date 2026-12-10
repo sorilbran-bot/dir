@@ -113,7 +113,7 @@ const organizations = defineCollection({
           criteria: criteria.optional(), // rules for this competition or cohort, when they differ from the organization's
           speakers: z.array(z.string()).default([]), // session leaders, speakers or judges, as the program named them (name and role). Names only, no pages.
           participants: z.array(z.string()).default([]), // everyone the program named as taking part, as written in its announcement. Names only; records carry the details.
-          // Honor lists kept as lineage (R67): names grouped by the honoring organization's own categories, as it wrote them. Never records, never counted.
+          // Honor lists kept as lineage (R67): names grouped by the honoring organization's own categories, as it wrote them. Shown as lineage, not as records.
           honorees: z.array(z.object({ category: z.string(), names: z.array(z.string()) })).default([]),
           opens: z.coerce.date().optional(),
           closes: z.coerce.date().optional(),

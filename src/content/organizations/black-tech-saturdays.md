@@ -53,7 +53,7 @@ rounds:
     announced: 2026-11-30
     announcement_url: https://www.blacktechsaturdays.com/future-100-2026
     awards: "A recognition list of 114 innovators, entrepreneurs, ecosystem builders, creatives and changemakers, in five categories."
-    note: "Black Tech Saturdays began naming honorees on LinkedIn on November 30, 2026, and published the full list on its website. Selection included nominations, some of them self-nominations, so the Detroit Innovation Record keeps this honor as lineage: it appears in each person's history, and it is not counted as a founder milestone. Names and organizations are shown as Black Tech Saturdays wrote them on December 10, 2026."
+    note: "The Future 100 is Black Tech Saturdays naming the people it sees moving Detroit forward: founders, builders, organizers, creatives and civic leaders, in five categories. On the Detroit Innovation Record, this honor lives in each person's founder lineage, the part of their story that shows which communities claimed them and who stood with them along the way. Names and organizations appear as Black Tech Saturdays published them on December 10, 2026."
     honorees:
       - category: "Civic Leaders"
         names:

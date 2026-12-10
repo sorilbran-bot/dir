@@ -11,7 +11,7 @@ export const GET: APIRoute = async () => {
     publisher: SITE.publisher,
     url: SITE.url,
     record_start: SITE.recordStart,
-    note: 'Records dated before record_start are marked earlier_record and are not counted in totals.',
+    note: 'Records dated before record_start are marked earlier_record.',
     generated: new Date().toISOString(),
     records: recs.map((r) => ({
       id: r.d.record_id,

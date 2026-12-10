@@ -72,7 +72,7 @@ const jsonld = {
       {rd.honorees.length > 0 && (
         <div class="roster">
           <h2 class="sec">Honorees</h2>
-          <p class="fine">As named by {o.data.name}, in its own categories. A recognition list: part of each person's history on the record, not a counted milestone.</p>
+          <p class="fine">As named by {o.data.name}, in its own categories.</p>
           {rd.honorees.map((g) => (
             <>
               <h3>{g.category} ({g.names.length})</h3>
@@ -82,9 +82,11 @@ const jsonld = {
         </div>
       )}
       {rd.criteria && <Criteria c={rd.criteria} heading={`Eligibility for ${rd.label}`} />}
+      {!(rd.honorees.length > 0 && !list.length) && (<>
       <h2 class="sec">Records from this round</h2>
       <p class="count">{counted.length} {counted.length === 1 ? 'record' : 'records'}{list.length > counted.length && <> · {list.length - counted.length} earlier</>}</p>
-      {list.length ? <div class="cards">{list.map((r) => <RecordCard r={r} />)}</div> : rd.honorees.length > 0 ? <p class="empty">This honor list is kept as lineage, so it has no records of its own. Honorees' own milestones appear on the record separately.</p> : <p class="empty">No records from this round yet. The Detroit Innovation Record began on {fmtDate(new Date(SITE.recordStart))}.</p>}
+      {list.length ? <div class="cards">{list.map((r) => <RecordCard r={r} />)}</div> : <p class="empty">No records from this round yet. The Detroit Innovation Record began on {fmtDate(new Date(SITE.recordStart))}.</p>}
+      </>)}
       <StartNote />
     </div>
   </section>
