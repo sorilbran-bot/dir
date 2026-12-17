@@ -689,5 +689,14 @@
       "stamped": "2026-12-17T15:01:15Z",
       "status": "pending"
     }
+  ],
+  "DIR-2026-0037": [
+    {
+      "file": "/proofs/DIR-2026-0037/2290e2d70647.md",
+      "proof": "/proofs/DIR-2026-0037/2290e2d70647.md.ots",
+      "sha256": "2290e2d706479f3a8b13d9579088f950bf49466f838aef5df2f2c4ba577ce373",
+      "stamped": "2026-12-17T15:24:46Z",
+      "status": "pending"
+    }
   ]
 }
