@@ -698,5 +698,14 @@
       "stamped": "2026-12-17T15:24:46Z",
       "status": "pending"
     }
+  ],
+  "DIR-2026-0038": [
+    {
+      "file": "/proofs/DIR-2026-0038/27491eb252fe.md",
+      "proof": "/proofs/DIR-2026-0038/27491eb252fe.md.ots",
+      "sha256": "27491eb252fe03f54bb8a3c42a1ee86925d3f45dc73f648edefa6a7dcf2e401a",
+      "stamped": "2026-12-17T15:57:07Z",
+      "status": "pending"
+    }
   ]
 }
