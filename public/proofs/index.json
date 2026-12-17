@@ -597,6 +597,13 @@
       "sha256": "c6f7f9ba38c451f0fd4020cbd6081de10742f9b43ccdc4bad777f89a1cae02c5",
       "stamped": "2026-12-17T18:17:27Z",
       "status": "pending"
+    },
+    {
+      "file": "/proofs/DIR-2026-0031/b4b2ae4d179b.md",
+      "proof": "/proofs/DIR-2026-0031/b4b2ae4d179b.md.ots",
+      "sha256": "b4b2ae4d179bddb646be71e4942a451cf3f546aca245c1fadb849e3635476fb4",
+      "stamped": "2026-12-17T18:26:14Z",
+      "status": "pending"
     }
   ],
   "DIR-2026-0032": [
@@ -633,6 +640,13 @@
       "sha256": "11bc03159b4595b6a06aca04bc08f23517bac59962e2db408d37a98520831687",
       "stamped": "2026-12-17T18:17:29Z",
       "status": "pending"
+    },
+    {
+      "file": "/proofs/DIR-2026-0032/9a4dcf5c7d6d.md",
+      "proof": "/proofs/DIR-2026-0032/9a4dcf5c7d6d.md.ots",
+      "sha256": "9a4dcf5c7d6d6a0db354ec3f44c7775bd8c990e5f90f81f88422bd8be42fbd93",
+      "stamped": "2026-12-17T18:26:15Z",
+      "status": "pending"
     }
   ],
   "DIR-2026-0033": [
@@ -660,6 +674,13 @@
       "sha256": "20d86ad38ced02b61e0ce78f911c79c4daec59e205e8f39db32bbab17fd236fe",
       "stamped": "2026-12-17T18:17:30Z",
       "status": "pending"
+    },
+    {
+      "file": "/proofs/DIR-2026-0033/6086fdcf136f.md",
+      "proof": "/proofs/DIR-2026-0033/6086fdcf136f.md.ots",
+      "sha256": "6086fdcf136fd621b1c0fd6ee8719f431b8c8a8013394383b8eba33b9565feb6",
+      "stamped": "2026-12-17T18:26:17Z",
+      "status": "pending"
     }
   ],
   "DIR-2026-0034": [
@@ -677,6 +698,13 @@
       "proof": "/proofs/DIR-2026-0034/15d3a9d8d2f8.md.ots",
       "sha256": "15d3a9d8d2f8024e4b35881a33251fee30a5d66eca1c2c14e5e3f049a5d1d27f",
       "stamped": "2026-12-17T18:17:31Z",
+      "status": "pending"
+    },
+    {
+      "file": "/proofs/DIR-2026-0034/734876f74d44.md",
+      "proof": "/proofs/DIR-2026-0034/734876f74d44.md.ots",
+      "sha256": "734876f74d448c77663d528d2a725a1fed4166fb75be9d2c70b9062790116fb0",
+      "stamped": "2026-12-17T18:26:18Z",
       "status": "pending"
     }
   ],
@@ -713,6 +741,13 @@
       "proof": "/proofs/DIR-2026-0035/6df5322d9d57.md.ots",
       "sha256": "6df5322d9d570c224eb262ebc920607555cda65df537d293c033acfd23fe41f9",
       "stamped": "2026-12-17T18:17:32Z",
+      "status": "pending"
+    },
+    {
+      "file": "/proofs/DIR-2026-0035/a7de1a433958.md",
+      "proof": "/proofs/DIR-2026-0035/a7de1a433958.md.ots",
+      "sha256": "a7de1a4339588764bad3929ec29bdb0ab4f27fa129a5b22e491c0a1b08e6230c",
+      "stamped": "2026-12-17T18:26:20Z",
       "status": "pending"
     }
   ],
