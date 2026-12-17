@@ -680,5 +680,14 @@
       "stamped": "2026-12-10T14:11:01Z",
       "status": "anchored"
     }
+  ],
+  "DIR-2026-0036": [
+    {
+      "file": "/proofs/DIR-2026-0036/701fb7dcfa96.md",
+      "proof": "/proofs/DIR-2026-0036/701fb7dcfa96.md.ots",
+      "sha256": "701fb7dcfa96755896668479530aac6865ee5c993a56f3b2261f324f0f6c3fa0",
+      "stamped": "2026-12-17T15:01:15Z",
+      "status": "pending"
+    }
   ]
 }
