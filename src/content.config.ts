@@ -32,6 +32,8 @@ const records = defineCollection({
     amount: z.string().default('undisclosed'), // funding only, e.g. "$250,000"
     funding_kind: z.enum(['grant', 'investment', 'loan', 'prize']).optional(),
     tier: z.string().optional(), // the program's own name for the level, e.g. seed or scale
+    // Ledger lane: what kind of milestone this is for the home page ledger. Openings and launches use the first three; creative-project goes on any creative work, whatever its type.
+    lane: z.enum(['store-opening', 'restaurant-opening', 'product-launch', 'creative-project']).optional(),
     sources: z
       .array(
         z.object({
@@ -67,6 +69,7 @@ const businesses = defineCollection({
         }),
       )
       .default([]),
+    neighborhood: z.string().optional(), // Detroit neighborhood as the business or its sources name it, e.g. University District
     detroit_check: z.enum(['state-registration', 'county-dba', 'city-license', 'program-address-proof', 'business-address', 'not-confirmed']), // business-address: a brick-and-mortar or operating address in Detroit, documented publicly. not-confirmed: published as Southeast Michigan, not counted toward the pilot goal until checked
     example: z.boolean().default(false),
   }),
@@ -123,6 +126,7 @@ const organizations = defineCollection({
           event_label: z.string().optional(), // what the program calls it, e.g. Finals, Pitch Day
           awards: z.string().optional(),
           venue: z.string().optional(),
+          partners: z.array(reference('organizations')).default([]), // other organizations named as running it with the host (e.g. BTS x Michigan Central). Shown on their pages too.
           announcement_url: z.string().url().optional(),
           note: z.string().optional(),
         }),

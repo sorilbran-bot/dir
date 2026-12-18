@@ -41,7 +41,7 @@ const jsonld = {
     <div class="wrap">
       <dl class="crit-list round-facts">
         {rd.opens && rd.closes && <><dt>Applications</dt><dd>{fmtDate(rd.opens)} to {fmtDate(rd.closes)}</dd></>}
-        {!rd.opens && rd.closes && <><dt>Applications closed</dt><dd>{fmtDate(rd.closes)}</dd></>}
+        {!rd.opens && rd.closes && <><dt>{rd.closes >= new Date(new Date().toDateString()) ? 'Applications close' : 'Applications closed'}</dt><dd>{fmtDate(rd.closes)}</dd></>}
         {rd.finalists_announced && !rd.announced && <><dt>Finalists expected</dt><dd>{fmtDate(rd.finalists_announced)}</dd></>}
         {rd.event && <><dt>{rd.event_label ?? 'Event'}</dt><dd>{fmtDate(rd.event)}{rd.venue && <>, {rd.venue}</>}</dd></>}
         {rd.announced && <><dt>Winners announced</dt><dd>{fmtDate(rd.announced)}{!rd.event && rd.venue && <>, {rd.venue}</>}</dd></>}

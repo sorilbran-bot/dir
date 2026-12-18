@@ -229,3 +229,13 @@ footer a { color: var(--blue-ink); }
   .mast nav .sm { display: inline; }
   .mast nav .nav-contact { display: none; } /* reachable from How it works */
 }
+
+/* Ledger */
+.ledger-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 24px; }
+.ledger { list-style: none; padding: 0; margin: 16px 0 12px; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); border-top: 2px solid var(--ink); }
+.ledger li { border-bottom: 1px solid var(--line); }
+.ledger a { display: flex; align-items: baseline; gap: 10px; padding: 14px 12px 14px 0; color: var(--ink); text-decoration: none; }
+.ledger a:hover { color: var(--link); }
+.ledger b { font-family: var(--display); font-weight: 800; font-size: 32px; letter-spacing: -0.03em; line-height: 1; }
+.ledger-hoods { margin: 8px 0; }
+.ledger-hoods .label { margin-right: 8px; }

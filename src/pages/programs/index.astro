@@ -10,7 +10,7 @@ const n = (orgId: string, slug: string) => recs.filter((r) => r.counterparty?.id
 const when = (rd: (typeof rounds)[number]['rd']) => {
   const bits: string[] = [];
   if (rd.opens && rd.closes) bits.push(`Applications ${fmtDate(rd.opens)} to ${fmtDate(rd.closes)}`);
-  else if (rd.closes) bits.push(`Applications closed ${fmtDate(rd.closes)}`);
+  else if (rd.closes) bits.push(`Applications ${rd.closes >= new Date(new Date().toDateString()) ? 'close' : 'closed'} ${fmtDate(rd.closes)}`);
   if (rd.event) bits.push(`${rd.event_label ?? 'Event'} ${fmtDate(rd.event)}`);
   if (rd.announced) bits.push(`Announced ${fmtDate(rd.announced)}`);
   else if (rd.finalists_announced) bits.push(`Finalists expected ${fmtDate(rd.finalists_announced)}`);

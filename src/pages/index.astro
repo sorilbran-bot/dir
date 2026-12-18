@@ -3,7 +3,7 @@ import Base from '../layouts/Base.astro';
 import RecordCard from '../components/RecordCard.astro';
 import StartNote from '../components/StartNote.astro';
 import ComingUp from '../components/ComingUp.astro';
-import { SITE, TYPES, TYPE_KEYS, PILOT_TYPES } from '../site.config';
+import { SITE, TYPES, TYPE_KEYS, PILOT_TYPES, LANES, type Lane } from '../site.config';
 import { loadAll, counted, quarterOf, fmtDate } from '../lib/records';
 
 const { recs, orgs } = await loadAll();
@@ -19,6 +19,22 @@ const orgsWithRecords = orgs
 const tallyData = live.map((r) => [r.iso, r.type]);
 const pilotLabels = Object.fromEntries(PILOT_TYPES.map((t) => [t, TYPES[t].plural]));
 
+// The ledger: every counted record lands in exactly one line. A lane (store, restaurant, product, creative) wins over the record type.
+const asOf = new Date();
+const inLane = (l: Lane) => live.filter((r) => r.d.lane === l);
+const noLane = live.filter((r) => !r.d.lane);
+const money = (a: string) => { const m = a.replace(/,/g, '').match(/\$(\d+(?:\.\d+)?)/); return m ? Number(m[1]) : 0; };
+const fundingRecs = live.filter((r) => r.type === 'funding');
+const dollars = fundingRecs.reduce((t, r) => t + money(r.d.amount), 0);
+const ledger = [
+  ...(Object.keys(LANES) as Lane[]).map((l) => ({ n: inLane(l).length, label: LANES[l].plural, one: LANES[l].plural.replace(/s$/, '').replace('launche', 'launch'), href: `/records/${LANES[l].slug}/` })),
+  { n: noLane.filter((r) => r.type === 'launch').length, label: 'Other launches', one: 'Other launch', href: '/records/launch/' },
+  { n: noLane.filter((r) => r.type === 'funding').length, label: 'Grants, loans and prizes', one: 'Grant, loan or prize', href: '/records/funding/' },
+  { n: noLane.filter((r) => ['cohort', 'selected-participation', 'award'].includes(r.type)).length, label: 'Cohorts, selections and honors', one: 'Cohort, selection or honor', href: '/records/cohort/' },
+  { n: noLane.filter((r) => r.type === 'workshop').length, label: 'Workshops for founders', one: 'Workshop for founders', href: '/records/workshop/' },
+  { n: noLane.filter((r) => ['partnership', 'growth'].includes(r.type)).length, label: 'Partnerships and growth', one: 'Partnership or growth milestone', href: '/records/growth/' },
+].filter((x) => x.n > 0);
+const hoods = [...new Set(live.flatMap((r) => r.businesses.map((b) => b.data.neighborhood)).filter(Boolean) as string[])].sort();
 const jsonld = {
   '@context': 'https://schema.org',
   '@type': 'Dataset',
@@ -52,6 +68,22 @@ const jsonld = {
         <a class="chip-link" href="/records/?period=last-q">Last quarter</a>
         <a class="chip-link" href={`/records/?period=${year}`}>{year}</a>
       </div>
+    </div>
+  </section>
+
+  <section class="block ledger-block" aria-labelledby="ledger-h">
+    <div class="wrap">
+      <div class="ledger-head">
+        <h2 id="ledger-h">On the record</h2>
+        <p class="fine">Since {fmtDate(new Date(SITE.recordStart))} · as of <time datetime={asOf.toISOString().slice(0, 10)}>{fmtDate(asOf)}</time></p>
+      </div>
+      <ul class="ledger">
+        <li class="ledger-total"><a href="/records/"><b>{live.length}</b> {live.length === 1 ? 'record' : 'records'}</a></li>
+        {ledger.map((x) => <li><a href={x.href}><b>{x.n}</b> {(x.n === 1 ? x.one : x.label).toLowerCase()}</a></li>)}
+        {dollars > 0 && <li><a href="/records/funding/"><b>${dollars.toLocaleString('en-US')}</b> in grants, loans and prizes documented</a></li>}
+      </ul>
+      {hoods.length > 0 && <p class="ledger-hoods"><span class="label">Neighborhoods named so far</span> {hoods.join(' · ')}</p>}
+      <p class="fine">Every count links to the records behind it. Dollar figures add up only the amounts made public, so they are a floor, not a total.</p>
     </div>
   </section>
 

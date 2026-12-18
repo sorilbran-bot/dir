@@ -28,6 +28,12 @@ const byId = new Map(orgs.map((x) => [x.id, x]));
 // This organization's own lineage, then everything that names it in theirs.
 const up = ROLE_ORDER.map((role) => ({ role, items: d.connections.filter((k) => k.role === role).map((k) => ({ org: byId.get(k.org.id)!, note: k.note })) })).filter((g) => g.items.length);
 const down = ROLE_ORDER.map((role) => ({ role, items: orgs.flatMap((x) => x.data.connections.filter((k) => k.org.id === o.id && k.role === role).map((k) => ({ org: x, note: k.note }))) })).filter((g) => g.items.length);
+const today = new Date(new Date().toDateString());
+// Programs other organizations run with this one, or hold at its space (named as partner, or the venue names it).
+const withHere = orgs.filter((x) => x.id !== o.id).flatMap((x) => x.data.rounds
+  .filter((rd) => rd.partners.some((p) => p.id === o.id) || (rd.venue ?? '').includes(d.name))
+  .map((rd) => ({ host: x, rd, partner: rd.partners.some((p) => p.id === o.id) })))
+  .sort((a, b) => +(b.rd.closes ?? b.rd.event ?? b.rd.announced ?? 0) - +(a.rd.closes ?? a.rd.event ?? a.rd.announced ?? 0));
 const jsonld = {
   '@context': 'https://schema.org',
   '@type': 'ProfilePage',
@@ -86,7 +92,7 @@ const jsonld = {
                   {rd.format && <span class="fmt">{FORMAT[rd.format]}</span>}
                   <span class="round-meta">
                     {rd.opens && rd.closes && <>Applications {fmtDate(rd.opens)} to {fmtDate(rd.closes)}</>}
-                    {!rd.opens && rd.closes && <>Applications closed {fmtDate(rd.closes)}</>}
+                    {!rd.opens && rd.closes && <>{`Applications ${rd.closes >= today ? 'close' : 'closed'} ${fmtDate(rd.closes)}`}</>}
                     {rd.finalists_announced && !rd.announced && <> · Finalists expected {fmtDate(rd.finalists_announced)}</>}
                     {rd.event && <> · {(rd.event_label ?? 'Event') + ' ' + fmtDate(rd.event)}</>}
                     {rd.announced && <> · Announced {fmtDate(rd.announced)}</>}
@@ -96,6 +102,27 @@ const jsonld = {
                 </li>
               );
             })}
+          </ul>
+        </>
+      )}
+
+      {withHere.length > 0 && (
+        <>
+          <h2 class="sec">Programs with {d.name}</h2>
+          <ul class="rounds">
+            {withHere.map(({ host, rd, partner }) => (
+              <li>
+                <a class="round-name" href={`/org/${host.id}/${rd.slug}/`}>{rd.label}</a>
+                {rd.format && <span class="fmt">{FORMAT[rd.format]}</span>}
+                <span class="round-meta">
+                  {partner ? 'Run with' : 'Run by'} <a href={`/org/${host.id}/`}>{host.data.name}</a>
+                  {!partner && rd.venue && <> · at {rd.venue}</>}
+                  {rd.closes && <> · {`Applications ${rd.closes >= today ? 'close' : 'closed'} ${fmtDate(rd.closes)}`}</>}
+                  {rd.event && <> · {(rd.event_label ?? 'Event') + ' ' + fmtDate(rd.event)}</>}
+                  {rd.announcement_url && <> · <a href={rd.announcement_url} rel="noopener">Source</a></>}
+                </span>
+              </li>
+            ))}
           </ul>
         </>
       )}

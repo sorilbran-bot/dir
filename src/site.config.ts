@@ -29,6 +29,15 @@ export const TYPES = {
   workshop: { label: 'Workshop', plural: 'Workshops', blurb: 'Workshops, classes and trainings hosted for Detroit founders' },
 } as const;
 
+// Ledger lanes: plain-language groups on the home page ledger, each with its own page at /records/<slug>/.
+export const LANES = {
+  'store-opening': { slug: 'store-openings', plural: 'Store openings', blurb: 'Shops, studios and storefronts that opened their doors' },
+  'restaurant-opening': { slug: 'restaurant-openings', plural: 'Restaurant openings', blurb: 'Restaurants, cafes, bars and food spots that opened' },
+  'product-launch': { slug: 'product-launches', plural: 'Product launches', blurb: 'Products, apps and services that went to market' },
+  'creative-project': { slug: 'creative-projects', plural: 'Creative projects', blurb: 'Art, music, film, galleries and the people making them, whatever the milestone' },
+} as const;
+export type Lane = keyof typeof LANES;
+
 export type RecordType = keyof typeof TYPES;
 export const TYPE_KEYS = Object.keys(TYPES) as RecordType[];
 

@@ -2,14 +2,15 @@
 import Base from '../../layouts/Base.astro';
 import RecordCard from '../../components/RecordCard.astro';
 import StartNote from '../../components/StartNote.astro';
-import { SITE, TYPES, TYPE_KEYS, type RecordType } from '../../site.config';
+import { SITE, TYPES, TYPE_KEYS, LANES, type RecordType, type Lane } from '../../site.config';
 import { loadAll, counted, qLabel, type Rec } from '../../lib/records';
 
 export async function getStaticPaths() {
   const { recs } = await loadAll();
   const live = counted(recs);
-  const paths = new Map<string, { type?: RecordType; year?: number; quarter?: number }>();
+  const paths = new Map<string, { type?: RecordType; lane?: Lane; year?: number; quarter?: number }>();
   for (const t of TYPE_KEYS) paths.set(t, { type: t });
+  for (const [k, v] of Object.entries(LANES)) paths.set(v.slug, { lane: k as Lane });
   for (const r of live) {
     paths.set(`${r.year}`, { year: r.year });
     paths.set(`${r.year}/q${r.quarter}`, { year: r.year, quarter: r.quarter });
@@ -19,13 +20,13 @@ export async function getStaticPaths() {
   return [...paths].map(([path, props]) => ({ params: { path }, props }));
 }
 
-const { type, year, quarter } = Astro.props as { type?: RecordType; year?: number; quarter?: number };
+const { type, lane, year, quarter } = Astro.props as { type?: RecordType; lane?: Lane; year?: number; quarter?: number };
 const { recs } = await loadAll();
 const live = counted(recs);
-const list: Rec[] = live.filter((r) => (!type || r.type === type) && (!year || r.year === year) && (!quarter || r.quarter === quarter));
+const list: Rec[] = live.filter((r) => (!type || r.type === type) && (!lane || r.d.lane === lane) && (!year || r.year === year) && (!quarter || r.quarter === quarter));
 
 const periodName = year ? (quarter ? qLabel(year, quarter) : String(year)) : '';
-const typeName = type ? TYPES[type].plural : 'All records';
+const typeName = lane ? LANES[lane].plural : type ? TYPES[type].plural : 'All records';
 const title = [typeName, periodName].filter(Boolean).join(', ');
 
 // Is the period still open?
@@ -38,7 +39,7 @@ const fundingCount = list.filter((r) => r.type === 'funding').length;
 const fundingPublic = list.filter((r) => r.type === 'funding' && r.d.amount !== 'undisclosed').length;
 
 // Drill-down links
-const subYears = !year ? [...new Set(list.map((r) => r.year))] : [];
+const subYears = !year && !lane ? [...new Set(list.map((r) => r.year))] : [];
 const subQuarters = year && !quarter ? [...new Set(list.map((r) => r.quarter))].sort((a, b) => b - a) : [];
 const base = type ? `/records/${type}` : '/records';
 
@@ -61,11 +62,13 @@ const jsonld = {
       <nav class="crumbs on-blue" aria-label="Breadcrumb">
         <a href="/records/">Records</a>
         {type && <> / <a href={`/records/${type}/`}>{TYPES[type].plural}</a></>}
+        {lane && <> / <a href={`/records/${LANES[lane].slug}/`}>{LANES[lane].plural}</a></>}
         {year && <> / <a href={`${base}/${year}/`}>{year}</a></>}
         {quarter && <> / Q{quarter}</>}
       </nav>
       <h1>{title}</h1>
       {type && !year && <p class="lede">{TYPES[type].blurb}.</p>}
+      {lane && <p class="lede">{LANES[lane].blurb}.</p>}
       {year && (
         <p class="lede">{open
           ? `This period is still open. This page keeps growing until ${periodEnd}.`
