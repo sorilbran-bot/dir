@@ -877,5 +877,230 @@
       "stamped": "2026-12-18T21:59:11Z",
       "status": "pending"
     }
+  ],
+  "DIR-2026-0040": [
+    {
+      "file": "/proofs/DIR-2026-0040/4ad583c999f6.md",
+      "proof": "/proofs/DIR-2026-0040/4ad583c999f6.md.ots",
+      "sha256": "4ad583c999f6b96685229f9003e8c45cb6ee89f5c78c259ce99186a8377b1a5b",
+      "stamped": "2026-12-18T22:18:20Z",
+      "status": "pending"
+    }
+  ],
+  "DIR-2026-0045": [
+    {
+      "file": "/proofs/DIR-2026-0045/2ed11909d812.md",
+      "proof": "/proofs/DIR-2026-0045/2ed11909d812.md.ots",
+      "sha256": "2ed11909d812a237481a79483e5679d095d8568aa2bf180f77d2a0995696b5df",
+      "stamped": "2026-12-18T22:18:22Z",
+      "status": "pending"
+    }
+  ],
+  "DIR-2026-0046": [
+    {
+      "file": "/proofs/DIR-2026-0046/e3d8c6263014.md",
+      "proof": "/proofs/DIR-2026-0046/e3d8c6263014.md.ots",
+      "sha256": "e3d8c62630148537b2aed3a3d5dee9a5e55b4a751ed747f243bf4d79c64f8b63",
+      "stamped": "2026-12-18T22:18:23Z",
+      "status": "pending"
+    }
+  ],
+  "DIR-2026-0047": [
+    {
+      "file": "/proofs/DIR-2026-0047/32d9add017ae.md",
+      "proof": "/proofs/DIR-2026-0047/32d9add017ae.md.ots",
+      "sha256": "32d9add017ae177444001bdd07804eb93706131b73c10febef1f1ef387556f28",
+      "stamped": "2026-12-18T22:18:25Z",
+      "status": "pending"
+    }
+  ],
+  "DIR-2026-0048": [
+    {
+      "file": "/proofs/DIR-2026-0048/eec99ffb2677.md",
+      "proof": "/proofs/DIR-2026-0048/eec99ffb2677.md.ots",
+      "sha256": "eec99ffb2677e82f5c9834af072fdae5744625d7c0c4fcd68e33dc75bd274a32",
+      "stamped": "2026-12-18T22:18:26Z",
+      "status": "pending"
+    }
+  ],
+  "DIR-2026-0049": [
+    {
+      "file": "/proofs/DIR-2026-0049/c4bdc76b5430.md",
+      "proof": "/proofs/DIR-2026-0049/c4bdc76b5430.md.ots",
+      "sha256": "c4bdc76b5430082ccc3a5114caa5180f287689e31d5ed38c1404787744836cd9",
+      "stamped": "2026-12-18T22:18:28Z",
+      "status": "pending"
+    }
+  ],
+  "DIR-2026-0050": [
+    {
+      "file": "/proofs/DIR-2026-0050/5ccbc75881fe.md",
+      "proof": "/proofs/DIR-2026-0050/5ccbc75881fe.md.ots",
+      "sha256": "5ccbc75881fe984bf0388d36ab99875c87774475805c30733afce78c877f7bae",
+      "stamped": "2026-12-18T22:18:30Z",
+      "status": "pending"
+    }
+  ],
+  "DIR-2026-0051": [
+    {
+      "file": "/proofs/DIR-2026-0051/c30865acac68.md",
+      "proof": "/proofs/DIR-2026-0051/c30865acac68.md.ots",
+      "sha256": "c30865acac689f4c621eae00796e49af1d85fcee382b963829941d9cb356f774",
+      "stamped": "2026-12-18T22:18:33Z",
+      "status": "pending"
+    }
+  ],
+  "DIR-2026-0052": [
+    {
+      "file": "/proofs/DIR-2026-0052/2b6cfa549ce8.md",
+      "proof": "/proofs/DIR-2026-0052/2b6cfa549ce8.md.ots",
+      "sha256": "2b6cfa549ce87c7422a715d16fecb4cfe3b33f6208313cc62481c06629ad7e83",
+      "stamped": "2026-12-18T22:18:36Z",
+      "status": "pending"
+    }
+  ],
+  "DIR-2026-0053": [
+    {
+      "file": "/proofs/DIR-2026-0053/73a057108919.md",
+      "proof": "/proofs/DIR-2026-0053/73a057108919.md.ots",
+      "sha256": "73a057108919cfc8a437dcfbecc8899e3f62ba80c5bdb555220f7b1b01c2cbf1",
+      "stamped": "2026-12-18T22:18:38Z",
+      "status": "pending"
+    }
+  ],
+  "DIR-2026-0054": [
+    {
+      "file": "/proofs/DIR-2026-0054/605dbd8ff36d.md",
+      "proof": "/proofs/DIR-2026-0054/605dbd8ff36d.md.ots",
+      "sha256": "605dbd8ff36d6c89815a19169897ff4f37ac30c7c8362f0aa1ab91b8f8b45879",
+      "stamped": "2026-12-18T22:18:40Z",
+      "status": "pending"
+    }
+  ],
+  "DIR-2026-0055": [
+    {
+      "file": "/proofs/DIR-2026-0055/dd28dae84754.md",
+      "proof": "/proofs/DIR-2026-0055/dd28dae84754.md.ots",
+      "sha256": "dd28dae84754d15c8b36283a9fe90d36acafb9e095d23ba786ce15a10ea0bffb",
+      "stamped": "2026-12-18T22:18:42Z",
+      "status": "pending"
+    }
+  ],
+  "DIR-2026-0056": [
+    {
+      "file": "/proofs/DIR-2026-0056/3912e0e8304d.md",
+      "proof": "/proofs/DIR-2026-0056/3912e0e8304d.md.ots",
+      "sha256": "3912e0e8304dd1b9293210069da03121c1f1eef77ecf7272cdc85c243ee7dfbe",
+      "stamped": "2026-12-18T22:18:44Z",
+      "status": "pending"
+    }
+  ],
+  "DIR-2026-0057": [
+    {
+      "file": "/proofs/DIR-2026-0057/c2c123b4a354.md",
+      "proof": "/proofs/DIR-2026-0057/c2c123b4a354.md.ots",
+      "sha256": "c2c123b4a35412bb73f80dc6f212fada29d233001c71ea379a2d1967a83276b5",
+      "stamped": "2026-12-18T22:18:51Z",
+      "status": "pending"
+    }
+  ],
+  "DIR-2026-0058": [
+    {
+      "file": "/proofs/DIR-2026-0058/ae3c97f9fb21.md",
+      "proof": "/proofs/DIR-2026-0058/ae3c97f9fb21.md.ots",
+      "sha256": "ae3c97f9fb21d3e0a69f3f2d7e0580599a87ca9da32a57b0de7261444755c222",
+      "stamped": "2026-12-18T22:18:52Z",
+      "status": "pending"
+    }
+  ],
+  "DIR-2026-0059": [
+    {
+      "file": "/proofs/DIR-2026-0059/4682195c1a4b.md",
+      "proof": "/proofs/DIR-2026-0059/4682195c1a4b.md.ots",
+      "sha256": "4682195c1a4b78944e8454444ee6bd32f5a9dee6e74318f909406c45bf1a87aa",
+      "stamped": "2026-12-18T22:18:54Z",
+      "status": "pending"
+    }
+  ],
+  "DIR-2026-0060": [
+    {
+      "file": "/proofs/DIR-2026-0060/4eba61c7d3dd.md",
+      "proof": "/proofs/DIR-2026-0060/4eba61c7d3dd.md.ots",
+      "sha256": "4eba61c7d3ddcb1207253e7f912309c537639ae699f9e2fe4b5cd7bc5c7e37a8",
+      "stamped": "2026-12-18T22:18:57Z",
+      "status": "pending"
+    }
+  ],
+  "DIR-2026-0061": [
+    {
+      "file": "/proofs/DIR-2026-0061/47624c585699.md",
+      "proof": "/proofs/DIR-2026-0061/47624c585699.md.ots",
+      "sha256": "47624c58569934901d1cf3fde94c8d83b155b4efc103e0637de013e6d7e12ab1",
+      "stamped": "2026-12-18T22:18:59Z",
+      "status": "pending"
+    }
+  ],
+  "DIR-2026-0062": [
+    {
+      "file": "/proofs/DIR-2026-0062/c63de85081bf.md",
+      "proof": "/proofs/DIR-2026-0062/c63de85081bf.md.ots",
+      "sha256": "c63de85081bfe0bdd7790ff7eca8fef41761e142a372f8c0dde7c5c35362a478",
+      "stamped": "2026-12-18T22:19:01Z",
+      "status": "pending"
+    }
+  ],
+  "DIR-2026-0063": [
+    {
+      "file": "/proofs/DIR-2026-0063/bf8fba522309.md",
+      "proof": "/proofs/DIR-2026-0063/bf8fba522309.md.ots",
+      "sha256": "bf8fba5223095f3d1fec6324f5f43c44dfa1715d0fb50807975bf6bd27dadaf5",
+      "stamped": "2026-12-18T22:19:03Z",
+      "status": "pending"
+    }
+  ],
+  "DIR-2026-0064": [
+    {
+      "file": "/proofs/DIR-2026-0064/1eef59800552.md",
+      "proof": "/proofs/DIR-2026-0064/1eef59800552.md.ots",
+      "sha256": "1eef59800552caecc5f5c12f3a8d50e5dd0e503e9c2163fefd610912a1552983",
+      "stamped": "2026-12-18T22:19:05Z",
+      "status": "pending"
+    }
+  ],
+  "DIR-2026-0065": [
+    {
+      "file": "/proofs/DIR-2026-0065/90b87a264216.md",
+      "proof": "/proofs/DIR-2026-0065/90b87a264216.md.ots",
+      "sha256": "90b87a264216e3937d5d146317f26a4181ae79653e7ab34915ef4f0ee2d95d05",
+      "stamped": "2026-12-18T22:19:07Z",
+      "status": "pending"
+    }
+  ],
+  "DIR-2026-0066": [
+    {
+      "file": "/proofs/DIR-2026-0066/67a9111a05f2.md",
+      "proof": "/proofs/DIR-2026-0066/67a9111a05f2.md.ots",
+      "sha256": "67a9111a05f20775899be64199ddb352985e7353945b2ed9e1f4f450cdd1ff4a",
+      "stamped": "2026-12-18T22:19:09Z",
+      "status": "pending"
+    }
+  ],
+  "DIR-2026-0067": [
+    {
+      "file": "/proofs/DIR-2026-0067/50ec3fd629bb.md",
+      "proof": "/proofs/DIR-2026-0067/50ec3fd629bb.md.ots",
+      "sha256": "50ec3fd629bb8b178550339e3ac10fd58381552a9e9aa8d3e00b86c31f3a816c",
+      "stamped": "2026-12-18T22:19:11Z",
+      "status": "pending"
+    }
+  ],
+  "DIR-2026-0068": [
+    {
+      "file": "/proofs/DIR-2026-0068/56d9b0a615b4.md",
+      "proof": "/proofs/DIR-2026-0068/56d9b0a615b4.md.ots",
+      "sha256": "56d9b0a615b48d7d236be00d7dd03b8a6db027ccde1926e514fa19cf8b144591",
+      "stamped": "2026-12-18T22:19:13Z",
+      "status": "pending"
+    }
   ]
 }
