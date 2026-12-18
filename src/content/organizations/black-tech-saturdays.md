@@ -197,4 +197,11 @@ rounds:
       - Justin Onwenu, Michigan State Senator-elect for District 1 and the City of Detroit's first Director of Entrepreneurship and Economic Opportunity
       - Christina Ware, founder and Chief Ecosystem Architect of GapBridge Strategies
       - Johnnie Turnage, co-founder of Black Tech Saturdays
+  - slug: michigan-central-membership-cohort-2027
+    label: BTS x Michigan Central Membership Cohort 2027
+    format: program-cohort
+    closes: 2027-01-11
+    announcement_url: https://share-na2.hsforms.com/2NnM7eIJgSrKwQuYAv9t4RQ40u54p
+    awards: A membership program for companies at an inflection point. Participants join Michigan Central as members, can work from Michigan Central's member spaces, and get hands-on support from Black Tech Saturdays on storytelling, positioning, relationship-building and execution, with connections to customers, institutions, partners and capital in the Michigan Central ecosystem.
+    note: "Applications close Monday, Jan 11, 2027, at 11:59 pm ET; the application takes about 25 to 35 minutes. BTS describes it as a six-month membership experience, and lists the cohort run period as February to December 2027. The program favors founders building to scale, who treat storytelling as part of how the company operates and want visibility tied to traction. The application doesn't say whether the program is free, how many companies will be chosen, or whether founders must be based in Detroit. The application is the only public source DIR has found; BTS shares it by email."
 ---
