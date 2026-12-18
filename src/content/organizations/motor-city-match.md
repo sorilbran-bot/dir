@@ -3,25 +3,29 @@ slug: motor-city-match
 name: Motor City Match
 kind: program
 website: https://www.motorcitymatch.com
-summary: A City of Detroit small business program, run by DEGC, for businesses opening in vacant commercial space in Detroit. It gives cash grants of up to $100,000 (about $50,000 on average) plus business planning, development and design help, in rounds that open three times a year.
+summary: A City of Detroit small business program, run by DEGC, for businesses opening in vacant commercial space in Detroit. It gives cash grants of up to $100,000 plus free business planning, development and design help, in application rounds that open three times a year.
 run_by:
   - Economic Development Corporation of the City of Detroit (EDC)
 criteria:
-  source_label: Detroit Regional Chamber, "Motor City Match Round 30 Applications Now Being Accepted"
-  source_url: https://www.detroitchamber.com/motor-city-match-round-30-applications/
-  source_date: Sept 2, 2025 (Round 30)
+  source_label: Motor City Match Program Guidelines (EDC)
+  source_url: http://www.motorcitymatch.com/wp-content/uploads/2024/11/2024-MCM-Program-Guidelines_GF_11.26.24_Final.pdf
+  source_date: November 2024, linked as the current guidelines on motorcitymatch.com/resources
   captured: 2026-12-18
   last_checked: 2026-12-18
-  location_rule: The business must be new or opening in a currently vacant commercial space in Detroit. That includes businesses not yet open, businesses opening their first permanent location, and businesses opening an additional location. Applicants must be connected to Detroit by where they live or where the business is.
-  location_proof: Cash and Design applicants need a secured Detroit location, shown by a letter of intent, lease, deed, land contract or other legal claim. Plan and Develop applicants without a Detroit location must live in Detroit.
+  location_rule: The business must operate in Detroit. Plan and Develop applicants must be Detroit residents. Design and Cash applicants must have a secured, permanent location in Detroit.
+  location_proof: A secured Detroit location for Design and Cash (for example a lease, deed, land contract or letter of intent); Detroit residency for Plan and Develop.
   other:
-    - For-profit businesses only.
-    - "Cash track: gap-funding grants of up to $100,000, averaging $50,000. The business puts in at least 10% of total project costs as equity, and the grant can't be more than 50% of total project costs."
-    - "Plan track: up to $1,500 in business services from pre-approved consultants, for new and informal businesses working toward a business plan and a registered company."
-    - "Develop track: help for mobile, digital or home-based businesses that already make sales and are looking for a permanent space."
-    - "Design track: architectural design services, one-on-one consulting and group classes for owners who have a Detroit location."
-    - "All awardees: stay in Detroit at least three years, verify new jobs created or existing jobs kept, and show a community benefit."
-  note: DIR has not found a current eligibility page published by Motor City Match itself. These rules come from the Detroit Regional Chamber's Round 30 announcement and match the track descriptions on motorcitymatch.com (checked Dec 17, 2026). Questions go to motorcitymatch@degc.org.
+    - "Microenterprises (fewer than 5 employees, owner included) and small businesses (fewer than 50 employees, owner included)."
+    - Partnerships, LLCs, corporations, L3Cs and cooperative members can apply, as can faith-based organizations doing for-profit business. Franchises can't. Nonprofits can't apply as businesses, but a nonprofit that owns a building can apply as the building owner.
+    - "Plan track: up to 15 awardees per round, up to $1,500 in technical assistance."
+    - "Develop track: up to 15 awardees per round, up to $3,500 in technical assistance."
+    - "Design track: up to 10 awardees per round, up to $25,000 in design and technical assistance."
+    - "Cash track: up to 15 awardees per round, grants of up to $100,000 for businesses that show financial need and a lack of access to capital. Grants can't be more than 50% of total project cost (unless the project costs under $40,000), and the owner puts in at least 10% equity."
+    - "One active grant per owner per year, no repeat award in the same track, and no more than $100,000 per owner per year across awards."
+    - "Awardees stay at the awarded Detroit location at least 3 years, verify jobs created or kept, and show a community benefit."
+    - "Scoring (100 points): vision and plan, owner and team experience, market opportunity, community support (including benefit to low- and moderate-income areas), and owner and community investment. Businesses in Strategic Neighborhood Fund areas get 5 extra points. Awardees are picked within about 60 days of a round closing, with EDC board approval."
+    - "Three application rounds a year. Building owners can apply any time."
+  note: "Questions go to motorcitymatch@degc.org. The program's other free tools (commercial readiness form, capital readiness checklist, letter of intent template, permit guide) and partner lenders are listed at https://www.motorcitymatch.com/resources/"
 connections:
   - org: degc
     role: runs
