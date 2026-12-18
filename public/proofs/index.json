@@ -442,6 +442,13 @@
       "sha256": "fdbb73700b71591ac646e9f7228c1fb5e1427637e8080c7871ff5e883e0e0512",
       "stamped": "2026-11-24T18:19:09Z",
       "status": "anchored"
+    },
+    {
+      "file": "/proofs/DIR-2026-0020/b40efb653a44.md",
+      "proof": "/proofs/DIR-2026-0020/b40efb653a44.md.ots",
+      "sha256": "b40efb653a44293ee2c5d7042563ce167bf6e61c23ce77913aa1afda9075aff1",
+      "stamped": "2026-12-18T21:58:55Z",
+      "status": "pending"
     }
   ],
   "DIR-2026-0021": [
@@ -495,6 +502,13 @@
       "sha256": "7c6457594ae206a76e82a7300c9ca904bdd9f0fdf48c3a3564d6d8a1f5728290",
       "stamped": "2026-12-04T06:29:55Z",
       "status": "anchored"
+    },
+    {
+      "file": "/proofs/DIR-2026-0024/a0705f045f75.md",
+      "proof": "/proofs/DIR-2026-0024/a0705f045f75.md.ots",
+      "sha256": "a0705f045f75838fed88ff3a5fd58bcddb4406c51068aed7dfebc971230599a5",
+      "stamped": "2026-12-18T21:58:56Z",
+      "status": "pending"
     }
   ],
   "DIR-2026-0025": [
@@ -515,6 +529,13 @@
       "sha256": "f22d836db595777afd309b99f81516f312b3d0ab43ac790e238f5e84daeb6491",
       "stamped": "2026-12-01T01:58:37Z",
       "status": "anchored"
+    },
+    {
+      "file": "/proofs/DIR-2026-0025/945ee164671d.md",
+      "proof": "/proofs/DIR-2026-0025/945ee164671d.md.ots",
+      "sha256": "945ee164671d732800db747627b356b14d3594d2a09ae2259b9148fb97867c36",
+      "stamped": "2026-12-18T21:58:58Z",
+      "status": "pending"
     }
   ],
   "DIR-2026-0026": [
@@ -526,6 +547,13 @@
       "sha256": "f94bcd25dcbe464168f89b7a1af40f5f0d45fb61e3f4c4824541adc4709b253a",
       "stamped": "2026-12-01T05:37:37Z",
       "status": "anchored"
+    },
+    {
+      "file": "/proofs/DIR-2026-0026/1dea15644c3d.md",
+      "proof": "/proofs/DIR-2026-0026/1dea15644c3d.md.ots",
+      "sha256": "1dea15644c3d37b38cee89ed7bb7c633ba83c49899c33227cec58cca21b7fba4",
+      "stamped": "2026-12-18T21:59:00Z",
+      "status": "pending"
     }
   ],
   "DIR-2026-0027": [
@@ -537,6 +565,13 @@
       "sha256": "6052d8f794966c563d4db536b3a78cba3252bf6271c1ad0ae97b7c9697fc67bd",
       "stamped": "2026-12-01T05:37:39Z",
       "status": "anchored"
+    },
+    {
+      "file": "/proofs/DIR-2026-0027/85eafa52cc66.md",
+      "proof": "/proofs/DIR-2026-0027/85eafa52cc66.md.ots",
+      "sha256": "85eafa52cc6650eb0741b11832bc6d49a6c2945e9f937750d553c4232a8fcd58",
+      "stamped": "2026-12-18T21:59:02Z",
+      "status": "pending"
     }
   ],
   "DIR-2026-0028": [
@@ -548,6 +583,13 @@
       "sha256": "1c110f2b3d94e295736b1a432816c73301139f7b92991ef934091dccda2e867c",
       "stamped": "2026-12-01T05:37:40Z",
       "status": "anchored"
+    },
+    {
+      "file": "/proofs/DIR-2026-0028/1bd4cff44cd9.md",
+      "proof": "/proofs/DIR-2026-0028/1bd4cff44cd9.md.ots",
+      "sha256": "1bd4cff44cd9952755ef956ffcf2488ed14230c9146d9e5a302d404f0d4b052b",
+      "stamped": "2026-12-18T21:59:03Z",
+      "status": "pending"
     }
   ],
   "DIR-2026-0029": [
@@ -780,6 +822,13 @@
       "sha256": "701fb7dcfa96755896668479530aac6865ee5c993a56f3b2261f324f0f6c3fa0",
       "stamped": "2026-12-17T15:01:15Z",
       "status": "anchored"
+    },
+    {
+      "file": "/proofs/DIR-2026-0036/4c95cb5edb4d.md",
+      "proof": "/proofs/DIR-2026-0036/4c95cb5edb4d.md.ots",
+      "sha256": "4c95cb5edb4ddcd8daab427494ec8181e736a03519861151e4dc7da62ba2350f",
+      "stamped": "2026-12-18T21:59:05Z",
+      "status": "pending"
     }
   ],
   "DIR-2026-0037": [
@@ -791,6 +840,13 @@
       "sha256": "2290e2d706479f3a8b13d9579088f950bf49466f838aef5df2f2c4ba577ce373",
       "stamped": "2026-12-17T15:24:46Z",
       "status": "anchored"
+    },
+    {
+      "file": "/proofs/DIR-2026-0037/5ac25044c991.md",
+      "proof": "/proofs/DIR-2026-0037/5ac25044c991.md.ots",
+      "sha256": "5ac25044c991624cc329b738395d087f5f11b21a81a32da1c270cfd6f8f7370f",
+      "stamped": "2026-12-18T21:59:09Z",
+      "status": "pending"
     }
   ],
   "DIR-2026-0038": [
@@ -813,6 +869,13 @@
       "sha256": "f3968d706c16532ff6959594d1133e2eba904c810e413d37c44bb68c5e2490f3",
       "stamped": "2026-12-17T18:39:06Z",
       "status": "anchored"
+    },
+    {
+      "file": "/proofs/DIR-2026-0039/986e3c76e489.md",
+      "proof": "/proofs/DIR-2026-0039/986e3c76e489.md.ots",
+      "sha256": "986e3c76e489ea961019514adf5cc9e09b4e3df34ccf5a59cd67e55c842e3c43",
+      "stamped": "2026-12-18T21:59:11Z",
+      "status": "pending"
     }
   ]
 }
