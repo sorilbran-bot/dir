@@ -3,6 +3,7 @@ import Base from '../../layouts/Base.astro';
 import RecordCard from '../../components/RecordCard.astro';
 import StartNote from '../../components/StartNote.astro';
 import Criteria from '../../components/Criteria.astro';
+import Linkify from '../../components/Linkify.astro';
 import { FORMAT, KIND, ROLE_TO, ROLE_FROM, ROLE_ORDER } from '../../lib/formats';
 import { SITE } from '../../site.config';
 import { loadAll, fmtDate } from '../../lib/records';
@@ -64,8 +65,8 @@ const jsonld = {
         <div class="lineage">
           <h2 class="sec">How it's connected</h2>
           <dl>
-            {up.map((g) => <><dt>{ROLE_TO[g.role]}</dt>{g.items.map((it) => <dd><a href={`/org/${it.org.id}/`}>{it.org.data.name}</a>{it.note && <span class="ln-note"> · {it.note}</span>}</dd>)}</>)}
-            {down.map((g) => <><dt>{ROLE_FROM[g.role]}</dt>{g.items.map((it) => <dd><a href={`/org/${it.org.id}/`}>{it.org.data.name}</a>{it.note && <span class="ln-note"> · {it.note}</span>}</dd>)}</>)}
+            {up.map((g) => <><dt>{ROLE_TO[g.role]}</dt>{g.items.map((it) => <dd><a href={`/org/${it.org.id}/`}>{it.org.data.name}</a>{it.note && <span class="ln-note"> · <Linkify text={it.note} /></span>}</dd>)}</>)}
+            {down.map((g) => <><dt>{ROLE_FROM[g.role]}</dt>{g.items.map((it) => <dd><a href={`/org/${it.org.id}/`}>{it.org.data.name}</a>{it.note && <span class="ln-note"> · <Linkify text={it.note} /></span>}</dd>)}</>)}
           </dl>
         </div>
       )}
@@ -89,6 +90,7 @@ const jsonld = {
                     {rd.finalists_announced && !rd.announced && <> · Finalists expected {fmtDate(rd.finalists_announced)}</>}
                     {rd.event && <> · {(rd.event_label ?? 'Event') + ' ' + fmtDate(rd.event)}</>}
                     {rd.announced && <> · Announced {fmtDate(rd.announced)}</>}
+                    {rd.announcement_url && <> · <a href={rd.announcement_url} rel="noopener">Source</a></>}
                   </span>
                   <span class="mono">{n} {n === 1 ? 'record' : 'records'}</span>
                 </li>

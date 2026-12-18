@@ -1,0 +1,7 @@
+---
+// Plain text with any https:// links turned into real links, so a source named in a note is clickable.
+interface Props { text: string }
+const { text } = Astro.props;
+const parts = text.split(/(https?:\/\/[^\s)]+[^\s).,;:])/g);
+---
+{parts.map((p) => (/^https?:\/\//.test(p) ? <a href={p} rel="noopener">{p.replace(/^https?:\/\/(www\.)?/, '')}</a> : p))}

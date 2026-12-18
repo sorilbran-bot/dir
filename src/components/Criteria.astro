@@ -1,5 +1,6 @@
 ---
 import { fmtDate, isoDate } from '../lib/records';
+import Linkify from './Linkify.astro';
 const { c, heading = 'Eligibility on file' } = Astro.props;
 ---
 <div class="criteria" id="criteria">
@@ -13,6 +14,6 @@ const { c, heading = 'Eligibility on file' } = Astro.props;
     {c.location_proof && <><dt>What applicants had to show</dt><dd>{c.location_proof}</dd></>}
     {c.other.length > 0 && <><dt>Other requirements</dt><dd><ul>{c.other.map((x: string) => <li>{x}</li>)}</ul></dd></>}
   </dl>
-  {c.note && <p class="crit-note">{c.note}</p>}
+  {c.note && <p class="crit-note"><Linkify text={c.note} /></p>}
   <p class="crit-dates mono">Saved <time datetime={isoDate(c.captured)}>{fmtDate(c.captured)}</time> · Last checked <time datetime={isoDate(c.last_checked)}>{fmtDate(c.last_checked)}</time></p>
 </div>

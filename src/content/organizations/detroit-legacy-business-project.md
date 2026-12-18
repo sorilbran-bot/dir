@@ -37,7 +37,7 @@ rounds:
     venue: Detroit Historical Museum
     awards: $310,000 to 16 businesses, two $50,000 citywide grants and fourteen $15,000 district grants
     announcement_url: https://www.degc.org/post/detroit-legacy-business-project-honors-16-historic-small-businesses-with-more-than-300-000-in-grant
-    note: The program launched in November 2024 at Bert's Marketplace in Eastern Market.
+    note: "The program launched in November 2024 at Bert's Marketplace in Eastern Market (https://www.degc.org/post/detroit-legacy-business-project-passes-1-2-million-in-grants-with-round-4-awards)."
   - slug: round-2
     label: Round 2
     format: grant-round
@@ -53,7 +53,7 @@ rounds:
     announced: 2026-03-26
     awards: $15,000 grants plus $5,000 and $2,500 microgrants
     announcement_url: https://detroitmi.gov/sites/detroitmi.localhost/files/2026-04/Round%203%20Grant%20Recipients%20-%20DLBP.pdf
-    note: Recipients were selected March 2 and honored at a grant reception on March 26, 2026. By August 2026, DEGC reported the program had awarded nearly $1 million to 76 legacy businesses across its first three rounds.
+    note: "Recipients were selected March 2 and honored at a grant reception on March 26, 2026. By August 2026, DEGC reported the program had awarded nearly $1 million to 76 legacy businesses across its first three rounds (https://www.degc.org/post/detroit-opens-applications-for-round-4-of-the-detroit-legacy-business-project)."
   - slug: round-4
     label: Round 4
     format: grant-round
