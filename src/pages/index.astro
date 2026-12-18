@@ -27,6 +27,7 @@ const jsonld = {
   description: SITE.description,
   url: SITE.url,
   temporalCoverage: `${SITE.recordStart}/..`,
+  datePublished: SITE.firstPublished,
   spatialCoverage: { '@type': 'Place', name: 'Detroit, Michigan' },
   isAccessibleForFree: true,
   publisher: { '@type': 'Organization', '@id': 'https://detroitmediainnovation.com/#dmil', name: SITE.publisher, url: SITE.publisherUrl, founder: { '@type': 'Person', name: SITE.founder } },

@@ -9,6 +9,8 @@ export const SITE = {
   founder: 'Sorilbran Stone',
   // Nothing dated before this counts. Earlier records show as "Earlier record".
   recordStart: '2026-11-01',
+  // The day the site went live and the first records were published.
+  firstPublished: '2026-11-23',
   description:
     "A free public archive of dated, sourced milestones from Detroit's founder and business ecosystem.",
 };

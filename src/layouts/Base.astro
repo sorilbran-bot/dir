@@ -5,6 +5,19 @@ const { title, description = SITE.description, jsonld, canonical } = Astro.props
 const fullTitle = title ? `${title} · ${SITE.name}` : `${SITE.name}: Detroit's innovation, on the record`;
 const canon = canonical ?? new URL(Astro.url.pathname, SITE.url).href;
 const path = Astro.url.pathname;
+// WebSite markup tells Google the site's name (it otherwise guesses, sometimes wrongly).
+const siteLd = path === '/' ? {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  '@id': `${SITE.url}/#website`,
+  name: SITE.name,
+  alternateName: [SITE.short, 'detroitinnovationrecord.com'],
+  url: `${SITE.url}/`,
+  datePublished: SITE.firstPublished,
+  inLanguage: 'en-US',
+  publisher: { '@type': 'Organization', '@id': 'https://detroitmediainnovation.com/#dmil', name: SITE.publisher, url: SITE.publisherUrl },
+} : null;
+const allLd = [siteLd, ...(Array.isArray(jsonld) ? jsonld : jsonld ? [jsonld] : [])].filter(Boolean);
 const here = (p: string) => (p === '/' ? path === '/' : path.startsWith(p)) ? 'page' : undefined;
 ---
 <!doctype html>
@@ -18,6 +31,8 @@ const here = (p: string) => (p === '/' ? path === '/' : path.startsWith(p)) ? 'p
   <link rel="canonical" href={canon} />
   <meta property="og:title" content={fullTitle} />
   <meta property="og:description" content={description} />
+  <meta property="og:site_name" content={SITE.name} />
+  <meta name="application-name" content={SITE.name} />
   <meta property="og:type" content="website" />
   <meta property="og:url" content={canon} />
   <link rel="alternate" type="application/json" href="/records.json" title="All records (JSON)" />
@@ -26,7 +41,7 @@ const here = (p: string) => (p === '/' ? path === '/' : path.startsWith(p)) ? 'p
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" />
   <link rel="stylesheet" href="/styles.css" />
-  {jsonld && <script type="application/ld+json" set:html={JSON.stringify(jsonld)} />}
+  {allLd.map((ld) => <script type="application/ld+json" set:html={JSON.stringify(ld)} />)}
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
